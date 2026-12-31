@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020">
+<rect x="0" y="0" width="1600" height="1020" rx="0" fill="#fff0f3" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1600" height="150" rx="0" fill="#39243f" stroke="none" stroke-width="0"/>
+<text x="60" y="78" font-size="46" fill="#ffffff" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">AI Resume Screener — Architecture</text>
+<text x="62" y="122" font-size="25" fill="#ffcdde" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">TF-IDF + cosine similarity + skill matching · no API key</text>
+<line x1="526" y1="355" x2="567" y2="355" stroke="#c03865" stroke-width="6"/><polygon points="567,355 545,342 545,368" fill="#c03865"/>
+<line x1="1041" y1="355" x2="1082" y2="355" stroke="#c03865" stroke-width="6"/><polygon points="1082,355 1060,342 1060,368" fill="#c03865"/>
+<line x1="1320" y1="511" x2="1320" y2="577" stroke="#c03865" stroke-width="6"/><polygon points="1320,577 1307,555 1333,555" fill="#c03865"/>
+<line x1="1084" y1="735" x2="1043" y2="735" stroke="#c03865" stroke-width="6"/><polygon points="1043,735 1065,722 1065,748" fill="#c03865"/>
+<line x1="569" y1="735" x2="528" y2="735" stroke="#c03865" stroke-width="6"/><polygon points="528,735 550,722 550,748" fill="#c03865"/>
+<rect x="60" y="205" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="120" cy="263" r="32" fill="#c03865"/>
+<text x="120" y="275" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
+<text x="172" y="273" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Inputs</text>
+<text x="94" y="350" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">A resume and a job</text><text x="94" y="386" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">description, uploaded as files</text><text x="94" y="422" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">or pasted as text.</text>
+<rect x="88" y="443" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="290.0" y="472" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">resume + job description</text>
+<rect x="575" y="205" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="635" cy="263" r="32" fill="#7b4b94"/>
+<text x="635" y="275" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<text x="687" y="273" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Text extraction</text>
+<text x="609" y="350" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Optional parsers turn both</text><text x="609" y="386" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">documents into clean plain</text><text x="609" y="422" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">text.</text>
+<rect x="603" y="443" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="805.0" y="472" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">text_extraction.py</text>
+<rect x="1090" y="205" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="1150" cy="263" r="32" fill="#b82e5c"/>
+<text x="1150" y="275" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text>
+<text x="1202" y="273" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Tokenization</text>
+<text x="1124" y="350" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Lowercase content tokens are</text><text x="1124" y="386" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">extracted and stop words</text><text x="1124" y="422" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">removed.</text>
+<rect x="1118" y="443" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="1320.0" y="472" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">screener.py</text>
+<rect x="1090" y="585" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="1150" cy="643" r="32" fill="#7b4b94"/>
+<text x="1150" y="655" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">4</text>
+<text x="1202" y="653" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">TF-IDF vectors</text>
+<text x="1124" y="730" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Term frequency × inverse</text><text x="1124" y="766" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">document frequency weights</text><text x="1124" y="802" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">each word in both texts.</text>
+<rect x="1118" y="823" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="1320.0" y="852" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">implemented from scratch</text>
+<rect x="575" y="585" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="635" cy="643" r="32" fill="#c03865"/>
+<text x="635" y="655" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">5</text>
+<text x="687" y="653" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Similarity + skills</text>
+<text x="609" y="730" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Cosine similarity compares</text><text x="609" y="766" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">vectors; curated skills give</text><text x="609" y="802" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">matched / missing lists.</text>
+<rect x="603" y="823" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="805.0" y="852" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">cosine + skill extraction</text>
+<rect x="60" y="585" width="460" height="300" rx="28" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<circle cx="120" cy="643" r="32" fill="#b82e5c"/>
+<text x="120" y="655" font-size="34" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">6</text>
+<text x="172" y="653" font-size="31" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Match score</text>
+<text x="94" y="730" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">70% text similarity + 30% skill</text><text x="94" y="766" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">coverage, shown in the app or</text><text x="94" y="802" font-size="25" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">as CLI / JSON output.</text>
+<rect x="88" y="823" width="404" height="44" rx="20" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="290.0" y="852" font-size="22" fill="#c03865" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Streamlit UI · CLI · JSON</text>
+<text x="60" y="990" font-size="23" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Venkata Siri Valavala  ·  Python · Streamlit · NLP</text>
+</svg>

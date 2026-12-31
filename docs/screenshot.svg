@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1150" viewBox="0 0 1600 1150">
+<rect x="0" y="0" width="1600" height="1150" rx="0" fill="#fff0f3" stroke="none" stroke-width="0"/>
+<rect x="45" y="40" width="1510" height="1070" rx="36" fill="#ffffff" stroke="#dbb5c5" stroke-width="3"/>
+<path d="M45 125 L45 76 Q45 40 81 40 L1519 40 Q1555 40 1555 76 L1555 125 Z" fill="#39243f"/>
+<circle cx="94" cy="82" r="14" fill="#ff6e8c"/>
+<circle cx="142" cy="82" r="14" fill="#ffcd78"/>
+<circle cx="190" cy="82" r="14" fill="#96dcAA"/>
+<text x="250" y="92" font-size="25" fill="#ffdce8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">localhost:8501</text>
+<text x="90" y="205" font-size="48" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">AI Resume Screener</text>
+<text x="92" y="252" font-size="26" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Compare a resume with a job description using TF-IDF similarity and skill matching. No API key needed.</text>
+<text x="90" y="332" font-size="32" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Resume</text>
+<text x="835" y="332" font-size="32" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Job description</text>
+<rect x="90" y="350" width="675" height="150" rx="22" fill="#fffaf7" stroke="#dbb5c5" stroke-width="3"/>
+<line x1="108" y1="352" x2="747" y2="352" stroke="#c03865" stroke-width="4" stroke-dasharray="18 16"/>
+<text x="118" y="402" font-size="25" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Upload resume</text>
+<rect x="118" y="422" width="619" height="56" rx="16" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="138" y="459" font-size="24" fill="#c03865" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">sample_resume.txt</text>
+<rect x="835" y="350" width="675" height="150" rx="22" fill="#fffaf7" stroke="#dbb5c5" stroke-width="3"/>
+<line x1="853" y1="352" x2="1492" y2="352" stroke="#c03865" stroke-width="4" stroke-dasharray="18 16"/>
+<text x="863" y="402" font-size="25" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Upload job description</text>
+<rect x="863" y="422" width="619" height="56" rx="16" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<text x="883" y="459" font-size="24" fill="#c03865" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">sample_job_description.txt</text>
+<rect x="90" y="530" width="310" height="72" rx="24" fill="#b82e5c" stroke="none" stroke-width="0"/>
+<text x="245.0" y="576.0" font-size="27" fill="#ffffff" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Screen resume</text>
+<text x="90" y="663" font-size="26" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Match score</text>
+<text x="90" y="728" font-size="58" fill="#c03865" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">39.9%</text>
+<rect x="420" y="700" width="1090" height="38" rx="19" fill="#ffe7e8" stroke="none" stroke-width="0"/>
+<rect x="420" y="700" width="434" height="38" rx="19" fill="#b82e5c" stroke="none" stroke-width="0"/>
+<text x="90" y="793" font-size="24" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Text similarity (TF-IDF)</text>
+<text x="90" y="838" font-size="36" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0.3042</text>
+<text x="835" y="793" font-size="24" fill="#6e556e" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Required-skill coverage</text>
+<text x="835" y="838" font-size="36" fill="#39243f" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">62%</text>
+<text x="90" y="892" font-size="28" fill="#2e7d5a" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Matched skills</text>
+<text x="90" y="932" font-size="25" fill="#39243f" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Communication, Computer Vision, Deep Learning, Git, GitHub, Machine Learning, NLP, NumPy, Pandas, Problem</text><text x="90" y="968" font-size="25" fill="#39243f" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Solving, Python, SQL, Scikit-learn</text>
+<text x="90" y="1018" font-size="28" fill="#b43246" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Missing skills</text>
+<text x="90" y="1058" font-size="25" fill="#39243f" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">AWS, Data Visualization, Docker, FastAPI, Flask, PyTorch, REST APIs, TensorFlow</text>
+</svg>

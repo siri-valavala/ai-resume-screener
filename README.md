@@ -5,6 +5,13 @@ measures how well the resume matches the role, extracts the skills mentioned
 on both sides, and clearly shows which required skills are **matched** and
 which are **missing** — with no API key required.
 
+## App Preview
+
+![App preview](docs/screenshot.svg)
+
+*App preview with sample output — the sample resume scores 39.9% against the
+sample job description (TF-IDF similarity 0.3042, skill coverage 62%).*
+
 ## Features
 
 - 📄 **File upload** (txt/md/pdf/docx) or paste text for both resume and job description
@@ -39,6 +46,28 @@ which are **missing** — with no API key required.
    `70% × text similarity + 30% × required-skill coverage`, scaled to 0–100.
    It is best used to *compare* candidates for the same role rather than as
    an absolute pass/fail mark.
+
+## Architecture
+
+![Architecture](docs/architecture.svg)
+
+```mermaid
+flowchart LR
+    A["Resume + job description<br/>upload / paste"] --> B["Text extraction<br/>text_extraction.py"]
+    B --> C["Tokenization<br/>stop words removed"]
+    C --> D["TF-IDF vectors<br/>implemented from scratch"]
+    D --> E["Cosine similarity<br/>+ skill extraction"]
+    E --> F["Match score<br/>70% similarity + 30% skill coverage"]
+    F --> G["Streamlit UI / CLI / JSON"]
+```
+
+| File | Responsibility |
+| --- | --- |
+| `app.py` | Streamlit web UI: resume + job description inputs, match score, matched/missing skills |
+| `cli.py` | Command-line interface with optional `--json` output |
+| `screener.py` | Core logic: tokenization, TF-IDF, cosine similarity, skill extraction, match score, ranking |
+| `text_extraction.py` | Extract plain text from txt/md/pdf/docx uploads |
+| `tests/test_screener.py` | Unit tests for the core logic |
 
 ## Run Locally
 
@@ -90,6 +119,9 @@ ai-resume-screener/
 ├── screener.py                     # TF-IDF, cosine similarity, skill extraction
 ├── text_extraction.py              # txt/md/pdf/docx text extraction
 ├── requirements.txt
+├── docs/
+│   ├── screenshot.svg      # App preview with sample output
+│   └── architecture.svg    # Architecture diagram
 ├── sample_data/
 │   ├── sample_resume.txt           # Fictional sample resume
 │   └── sample_job_description.txt  # Sample job description
