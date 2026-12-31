@@ -1,0 +1,30 @@
+Alex Carter
+Aspiring Machine Learning Engineer
+
+SUMMARY
+Computer science graduate with hands-on experience in Python, machine learning,
+and data analysis through academic projects and an internship. Built NLP
+applications including a document summarizer and a resume screening tool.
+
+TECHNICAL SKILLS
+Programming: Python, JavaScript, SQL
+AI/ML: Machine Learning, Deep Learning, NLP, Computer Vision
+Libraries: Scikit-learn, Pandas, NumPy, Streamlit, OpenCV
+Databases: MySQL, MongoDB
+Tools: Git, GitHub, VS Code, Google Colab
+
+EXPERIENCE
+Machine Learning Intern, Example Tech Labs (2025)
+- Trained object detection models with YOLO and OpenCV on labelled datasets.
+- Evaluated models and tuned hyperparameters to improve accuracy.
+- Built data analysis dashboards with Pandas and Streamlit.
+
+PROJECTS
+AI Document Summarizer - Extractive summarization app built with Python and NLP.
+AI Resume Screener - TF-IDF based resume matching with skill extraction.
+
+EDUCATION
+B.Tech in Computer Science, Example Institute of Technology (2026)
+
+SOFT SKILLS
+Communication, Teamwork, Problem Solving

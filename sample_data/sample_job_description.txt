@@ -1,0 +1,22 @@
+Junior Machine Learning Engineer
+
+We are looking for a Junior Machine Learning Engineer to join our AI team.
+You will build and evaluate machine learning models, work with NLP and
+computer vision pipelines, and ship data-driven features with the product team.
+
+Required skills:
+- Strong Python programming and SQL
+- Machine Learning and Deep Learning fundamentals
+- Experience with Scikit-learn, Pandas, and NumPy
+- NLP or Computer Vision project experience
+- Git and GitHub for version control
+- Good communication and problem solving skills
+
+Nice to have:
+- TensorFlow or PyTorch
+- Docker and AWS deployment experience
+- REST APIs with Flask or FastAPI
+- Data visualization experience
+
+You will collaborate with engineers and data scientists, analyse datasets,
+train models, and present results clearly to the team.
